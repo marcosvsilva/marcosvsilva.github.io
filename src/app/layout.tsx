@@ -11,7 +11,7 @@ const inter = Inter({ subsets: ['latin'] });
 export const metadata: Metadata = {
   title: 'Marcos Silva',
   description: 'Marcos Silva dev site',
-  applicationName: 'Test application',
+  applicationName: 'Marcos Silva',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
