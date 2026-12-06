@@ -1,0 +1,65 @@
+{
+  "locale": {
+    "name": "English",
+    "htmlLang": "en",
+    "ogLocale": "en_US"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "work": "Work",
+    "menu": "Menu",
+    "navigation": "Navigation",
+    "closeMenu": "Close menu"
+  },
+  "language": "Language",
+  "toggleTheme": "Toggle dark mode",
+  "home": {
+    "title": "Software engineer and AI engineer.",
+    "intro": "I’m Marcos, a AI engineer living in Dublin, Ireland. I work at Softworks building LLM applications: assistants that answer from company documents, use company systems on your behalf, and listen and talk back. Before that I did a master’s in computer science, researching AI for newborn health.",
+    "seeAll": "See all work"
+  },
+  "social": {
+    "email": "Send me an email",
+    "x": "Follow on X",
+    "instagram": "Follow on Instagram",
+    "github": "Follow on GitHub",
+    "linkedin": "Follow on LinkedIn"
+  },
+  "about": {
+    "title": "I’m Marcos Silva. I live in Dublin, where I work as an AI engineer.",
+    "photoAlt": "Marcos Silva in front of the Pantheon in Rome",
+    "paragraphs": [
+      "I’m Brazilian, from Goiás. I graduated from the Federal University of Goiás in 2017 and did my master’s in Computer Science there, defending my thesis in 2021.",
+      "I started my career in 2013 as a software engineer. For the next six years I built business systems at Jave Informática, Siacon and Aliare, mostly on the back-end.",
+      "In 2019 I went back to the university as a researcher. My master’s was about newborns: looking at how a baby’s pupils react to light to screen for eye problems early. Around the same time I joined CEIA, the Center of Excellence in AI, where I worked as a software and machine learning engineer until 2023.",
+      "In 2023 I joined Softworks and moved to Ireland. These days most of my time goes into an AI assistant platform: answering questions from documentation, carrying out tasks in company systems when the user asks, voice in and out, and the less visible work of keeping it reliable and its costs under control.",
+      "I enjoy back-end engineering and machine learning the most, though I’ve also worked as a full-stack engineer and a data scientist.",
+      "In my free time I photograph airplanes. Aviation is the engineering I never get tired of looking at. I also read fiction and research books, and watch documentaries about historical events."
+    ]
+  },
+  "work": {
+    "title": "Notes from my work.",
+    "intro": "Short notes on ideas from projects I’ve worked on: a problem, and the idea that solved it. Work done for companies is described without internal details.",
+    "readMore": "Read more",
+    "readArticle": "Read article",
+    "back": "Back to work"
+  },
+  "resume": {
+    "title": "Experience",
+    "present": "Present",
+    "roles": {
+      "softworks": "AI Engineer",
+      "ceia": "SDE & ML Engineer",
+      "ufg": "Researcher",
+      "software": "Software Engineer"
+    },
+    "ufg": "Federal University of Goiás"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "meta": {
+    "description": "Marcos Silva, software engineer and AI engineer in Dublin. Notes on LLM assistants, RAG and agents, and research on AI for newborn health."
+  }
+}
