@@ -1,0 +1,65 @@
+{
+  "locale": {
+    "name": "Português",
+    "htmlLang": "pt-BR",
+    "ogLocale": "pt_BR"
+  },
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "work": "Projetos",
+    "menu": "Menu",
+    "navigation": "Navegação",
+    "closeMenu": "Fechar menu"
+  },
+  "language": "Idioma",
+  "toggleTheme": "Alternar modo escuro",
+  "home": {
+    "title": "Engenheiro de software e engenheiro de IA.",
+    "intro": "Sou o Marcos, engenheiro de IA e moro em Dublin, na Irlanda. Trabalho na Softworks criando aplicações com LLMs: assistentes que respondem a partir dos documentos da empresa, usam os sistemas dela por você e entendem voz. Antes disso fiz mestrado em ciência da computação, pesquisando IA aplicada à saúde de recém-nascidos.",
+    "seeAll": "Ver tudo"
+  },
+  "social": {
+    "email": "Me mande um e-mail",
+    "x": "Siga no X",
+    "instagram": "Siga no Instagram",
+    "github": "Siga no GitHub",
+    "linkedin": "Siga no LinkedIn"
+  },
+  "about": {
+    "title": "Sou o Marcos Silva. Moro em Dublin, onde trabalho como engenheiro de IA.",
+    "photoAlt": "Marcos Silva em frente ao Panteão, em Roma",
+    "paragraphs": [
+      "Sou brasileiro, de Goiás. Me formei na Universidade Federal de Goiás em 2017 e fiz lá o mestrado em Ciência da Computação, defendendo a dissertação em 2021.",
+      "Comecei a carreira em 2013 como engenheiro de software. Nos seis anos seguintes desenvolvi sistemas de gestão na Jave Informática, na Siacon e na Aliare, principalmente no back-end.",
+      "Em 2019 voltei para a universidade como pesquisador. Meu mestrado foi sobre recém-nascidos: usar a reação das pupilas do bebê à luz para identificar cedo problemas oculares. Na mesma época entrei no CEIA, o Centro de Excelência em IA, onde trabalhei como engenheiro de software e de machine learning até 2023.",
+      "Em 2023 entrei na Softworks e me mudei para a Irlanda. Hoje passo a maior parte do tempo numa plataforma de assistente de IA: respostas a partir da documentação, tarefas nos sistemas da empresa quando o usuário pede, voz na entrada e na saída, e o trabalho menos visível de mantê-la confiável e com custos sob controle.",
+      "O que mais gosto é de back-end e machine learning, mas também já trabalhei como engenheiro full-stack e cientista de dados.",
+      "No tempo livre fotografo aviões. Aviação é a engenharia que nunca me canso de olhar. Também leio ficção e livros de pesquisa, e assisto a documentários sobre eventos históricos."
+    ]
+  },
+  "work": {
+    "title": "Notas do meu trabalho.",
+    "intro": "Notas curtas sobre ideias de projetos em que trabalhei: um problema e a ideia que o resolveu. Trabalhos feitos para empresas são descritos sem detalhes internos.",
+    "readMore": "Ler mais",
+    "readArticle": "Ler dissertação",
+    "back": "Voltar para projetos"
+  },
+  "resume": {
+    "title": "Experiência",
+    "present": "Atual",
+    "roles": {
+      "softworks": "Engenheiro de IA",
+      "ceia": "SDE e Engenheiro de ML",
+      "ufg": "Pesquisador",
+      "software": "Engenheiro de Software"
+    },
+    "ufg": "Universidade Federal de Goiás"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados."
+  },
+  "meta": {
+    "description": "Marcos Silva, engenheiro de software e de IA em Dublin. Notas sobre assistentes com LLMs, RAG e agentes, e pesquisa em IA para a saúde de recém-nascidos."
+  }
+}

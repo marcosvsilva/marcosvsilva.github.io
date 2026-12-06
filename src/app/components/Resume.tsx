@@ -1,6 +1,6 @@
 import React, { ReactNode } from 'react';
 
-import ArrowDownIcon from '../images/icons/ArrowDownIcon';
+import { getDictionary, Lang } from '../i18n/dictionaries';
 import BriefcaseIcon from '../images/icons/BriefcaseIcon';
 import Aliare from '../images/logos/Aliare';
 import Ceia from '../images/logos/Ceia';
@@ -8,7 +8,6 @@ import Jave from '../images/logos/Jave';
 import Siacon from '../images/logos/Siacon';
 import Softworks from '../images/logos/Softworks';
 import Ufg from '../images/logos/Ufg';
-import Button from './Button';
 
 interface ResumeRole {
   company: string;
@@ -18,46 +17,47 @@ interface ResumeRole {
   end: string;
 }
 
-function Resume() {
+function Resume({ lang }: { lang: Lang }) {
+  const t = getDictionary(lang).resume;
   const resume: ResumeRole[] = [
     {
       company: 'Softworks.com',
-      title: 'SDE & Data Scientist',
+      title: t.roles.softworks,
       logo: () => <Softworks />,
       start: '2023',
-      end: 'Present',
+      end: t.present,
     },
     {
       company: 'CEIA - Center of Excellence in AI',
-      title: 'SDE & ML Engineer',
+      title: t.roles.ceia,
       logo: () => <Ceia />,
       start: '2020',
       end: '2023',
     },
     {
-      company: 'Federal University of Goiás',
-      title: 'Researcher',
+      company: t.ufg,
+      title: t.roles.ufg,
       logo: () => <Ufg />,
       start: '2019',
       end: '2021',
     },
     {
       company: 'Aliare',
-      title: 'Software Engineer',
+      title: t.roles.software,
       logo: () => <Aliare />,
       start: '2017',
       end: '2019',
     },
     {
       company: 'Siacon',
-      title: 'Software Engineer',
+      title: t.roles.software,
       logo: () => <Siacon />,
       start: '2017',
       end: '2017',
     },
     {
       company: 'Jave Informática',
-      title: 'Software Engineer',
+      title: t.roles.software,
       logo: () => <Jave />,
       start: '2013',
       end: '2016',
@@ -68,7 +68,7 @@ function Resume() {
     <div className="rounded-2xl border border-zinc-100 p-6 dark:border-zinc-700/40">
       <h2 className="flex text-sm font-semibold text-zinc-900 dark:text-zinc-100">
         <BriefcaseIcon className="h-6 w-6 flex-none" />
-        <span className="ml-3">Experience</span>
+        <span className="ml-3">{t.title}</span>
       </h2>
       <ol className="mt-6 space-y-4">
         {resume.map((role, roleIndex) => (
@@ -95,15 +95,6 @@ function Resume() {
           </li>
         ))}
       </ol>
-      <Button
-        href="/files/resume.pdf"
-        download="MRSilvaResume.pdf"
-        variant="secondary"
-        className="group mt-6 w-full"
-      >
-        Download CV
-        <ArrowDownIcon className="h-4 w-4 stroke-zinc-400 transition group-active:stroke-zinc-600 dark:group-hover:stroke-zinc-50 dark:group-active:stroke-zinc-50" />
-      </Button>
     </div>
   );
 }

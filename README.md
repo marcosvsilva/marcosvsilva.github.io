@@ -9,8 +9,32 @@
 First, for run the site:
 
 ```bash
-npm run i && npm run dev
+npm i && npm run dev
 ```
+
+## Writing a note
+
+Notes live in `src/content/notes/<language>/`, one Markdown file per note with the same file name in every language folder (the file name is the URL slug):
+
+```md
+---
+title: Progress updates that cost nothing
+date: 2026-10-30
+summary: One or two sentences shown on the Home and Work pages.
+---
+
+Body paragraphs. `## Heading`, numbered lists and [links](/en/work/other-note) are supported.
+```
+
+A note with no body is listed without a page of its own; add `link:` to point it to an external URL instead.
+
+## Adding a language
+
+1. Copy `src/app/i18n/en.json` to `src/app/i18n/<code>.json` and translate it.
+2. Import it in `src/app/i18n/dictionaries.ts` and add it to `dictionaries`.
+3. Add the notes in `src/content/notes/<code>/`.
+
+Routes, the language switch, `<html lang>` and the alternate links for search engines pick it up from that list.
 
 ## Stacks
 
