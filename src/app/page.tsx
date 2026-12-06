@@ -16,7 +16,7 @@ export default function Home() {
 
           <div className="mt-6 flex gap-6">
             <CustomSocialIcon
-              url="mailto:marcos.v.silva@live.com"
+              url="mailto:mvrsilva.dev@gmail.com"
               ariaLabel="Send a message"
             />
             <CustomSocialIcon

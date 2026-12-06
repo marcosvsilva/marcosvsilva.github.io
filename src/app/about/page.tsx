@@ -66,8 +66,8 @@ export default function About() {
             />
             <div className="mt-5 border-t border-zinc-100 pt-5 dark:border-zinc-700/40" />
             <CustomSocialIconDescrition
-              url="mailto:marcos.v.silva@live.com"
-              ariaLabel="marcos.v.silva@live.com"
+              url="mailto:mvrsilva.dev@gmail.com"
+              ariaLabel="Send a message"
             />
           </ul>
         </div>
