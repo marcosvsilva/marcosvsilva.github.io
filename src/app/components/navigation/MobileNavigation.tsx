@@ -1,15 +1,20 @@
 import { Popover, Transition } from '@headlessui/react';
+import { usePathname } from 'next/navigation';
 import { Fragment } from 'react';
 
+import { getDictionary, langFromPath, localePath } from '../../i18n/dictionaries';
 import ChevronDownIcon from '../../images/icons/ChevronDownIcon';
 import CloseIcon from '../../images/icons/CloseIcon';
 import MobileNavItem from './MobileNavItem';
 
 function MobileNavigation({ ...props }) {
+  const lang = langFromPath(usePathname());
+  const t = getDictionary(lang).nav;
+
   return (
     <Popover {...props}>
       <Popover.Button className="group flex items-center rounded-full bg-white/90 px-4 py-2 text-sm font-medium text-zinc-800 shadow-lg shadow-zinc-800/5 ring-1 ring-zinc-900/5 backdrop-blur dark:bg-zinc-800/90 dark:text-zinc-200 dark:ring-white/10 dark:hover:ring-white/20">
-        Menu
+        {t.menu}
         <ChevronDownIcon className="ml-3 h-auto w-2 stroke-zinc-500 group-hover:stroke-zinc-700 dark:group-hover:stroke-zinc-400" />
       </Popover.Button>
       <Transition.Root>
@@ -39,20 +44,18 @@ function MobileNavigation({ ...props }) {
           >
             <div className="flex flex-row-reverse items-center justify-between">
               <Popover.Button
-                aria-label="Close menu"
+                aria-label={t.closeMenu}
                 className="-m-1 p-1"
               >
                 <CloseIcon className="h-6 w-6 text-zinc-500 dark:text-zinc-400" />
               </Popover.Button>
-              <h2 className="text-sm font-medium text-zinc-600 dark:text-zinc-400">Navigation</h2>
+              <h2 className="text-sm font-medium text-zinc-600 dark:text-zinc-400">{t.navigation}</h2>
             </div>
             <nav className="mt-6">
               <ul className="-my-2 divide-y divide-zinc-100 text-base text-zinc-800 dark:divide-zinc-100/5 dark:text-zinc-300">
-                <MobileNavItem href="/about">About</MobileNavItem>
-                {/* <MobileNavItem href="/articles">Articles</MobileNavItem>
-                <MobileNavItem href="/projects">Projects</MobileNavItem>
-                <MobileNavItem href="/speaking">Speaking</MobileNavItem>
-                <MobileNavItem href="/uses">Uses</MobileNavItem> */}
+                <MobileNavItem href={localePath(lang, '/')}>{t.home}</MobileNavItem>
+                <MobileNavItem href={localePath(lang, '/about')}>{t.about}</MobileNavItem>
+                <MobileNavItem href={localePath(lang, '/work')}>{t.work}</MobileNavItem>
               </ul>
             </nav>
           </Popover.Panel>

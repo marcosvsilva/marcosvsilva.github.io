@@ -4,12 +4,13 @@ import { usePathname } from 'next/navigation';
 
 type NavLinkProps = {
   link: string;
+  exact?: boolean;
   children: React.ReactNode;
 };
 
-function NavItem({ link, children }: NavLinkProps) {
+function NavItem({ link, exact = false, children }: NavLinkProps) {
   const pathname = usePathname();
-  const isActive = pathname === link;
+  const isActive = pathname === link || (!exact && pathname.startsWith(`${link}/`));
 
   return (
     <Link href={link}>
