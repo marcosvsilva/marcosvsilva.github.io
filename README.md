@@ -9,7 +9,7 @@
 First, for run the site:
 
 ```bash
-npm run i && npm run dev
+npm i && npm run dev
 ```
 
 ## Stacks
