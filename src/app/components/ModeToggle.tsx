@@ -1,5 +1,9 @@
+'use client';
+
+import { usePathname } from 'next/navigation';
 import React from 'react';
 
+import { getDictionary, langFromPath } from '../i18n/dictionaries';
 import MoonIcon from '../images/icons/MoonIcon';
 import SunIcon from '../images/icons/SunIcon';
 
@@ -25,10 +29,12 @@ function toggleMode() {
 }
 
 const ModeToggle: React.FC = () => {
+  const lang = langFromPath(usePathname());
+
   return (
     <button
       type="button"
-      aria-label="Toggle dark mode"
+      aria-label={getDictionary(lang).toggleTheme}
       className="group rounded-full bg-white/90 px-3 py-2 shadow-lg shadow-zinc-800/5 ring-1 ring-zinc-900/5 backdrop-blur transition dark:bg-zinc-800/90 dark:ring-white/10 dark:hover:ring-white/20"
       onClick={toggleMode}
     >
