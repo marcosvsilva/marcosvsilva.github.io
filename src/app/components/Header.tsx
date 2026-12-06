@@ -3,15 +3,18 @@
 import { usePathname } from 'next/navigation';
 import React, { useEffect, useRef } from 'react';
 
+import { stripLang } from '../i18n/dictionaries';
 import Avatar from './Avatar';
 import AvatarContainer from './AvatarContainer';
 import Container from './Container';
+import LanguageToggle from './LanguageToggle';
 import ModeToggle from './ModeToggle';
 import DesktopNavigation from './navigation/DesktopNavigation';
 import MobileNavigation from './navigation/MobileNavigation';
 
 function Header() {
-  const isHomePage = usePathname() == '/';
+  const pathname = usePathname();
+  const isHomePage = stripLang(pathname) === '/';
 
   const headerRef = useRef<HTMLDivElement>(null);
   const avatarRef = useRef<HTMLDivElement>(null);
@@ -145,7 +148,10 @@ function Header() {
                 <MobileNavigation className="pointer-events-auto md:hidden" />
                 <DesktopNavigation className="pointer-events-auto hidden md:block" />
               </div>
-              <div className="flex justify-end md:flex-1">
+              <div className="flex justify-end gap-3 md:flex-1">
+                <div className="pointer-events-auto">
+                  <LanguageToggle />
+                </div>
                 <div className="pointer-events-auto">
                   <ModeToggle />
                 </div>
